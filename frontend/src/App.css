@@ -1,0 +1,185 @@
+/* Body and Container */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f4f8;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  width: 90%;
+  max-width: 900px;
+  margin: 40px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Header */
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  color: #2c3e50;
+}
+
+header p {
+  font-size: 1.1rem;
+  color: #7f8c8d;
+}
+
+/* Ticket Form */
+.ticket-form {
+  width: 100%;
+  max-width: 600px;
+  background-color: #fff;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  margin-bottom: 40px;
+}
+
+.ticket-form input,
+.ticket-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.ticket-form button {
+  width: 100%;
+  background-color: #3498db;
+  color: #fff;
+  padding: 12px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.ticket-form button:hover {
+  background-color: #2980b9;
+}
+
+/* Ticket List */
+.ticket-list {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+
+/* Ticket Card */
+.ticket {
+  width: 100%;
+  max-width: 700px;
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.ticket:hover {
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.ticket h3 {
+  margin-bottom: 12px;
+  color: #2c3e50;
+}
+
+.ticket p {
+  margin: 6px 0;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* SLA Overdue */
+.sla-overdue {
+  border-left: 6px solid #e74c3c;
+  padding-left: 14px;
+}
+
+/* Status Badge */
+.ticket-status {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  color: #fff;
+  margin-left: 10px;
+}
+
+.status-open {
+  background-color: #3498db;
+}
+
+.status-closed {
+  background-color: #2ecc71;
+}
+
+/* SLA Deadline Text */
+.sla-text {
+  font-weight: bold;
+  color: #e67e22;
+}
+
+/* Comments */
+.comments {
+  margin-top: 15px;
+  padding-top: 10px;
+  border-top: 1px solid #eee;
+}
+
+.comments h4 {
+  font-size: 1rem;
+  margin-bottom: 10px;
+  color: #2c3e50;
+}
+
+.comments p {
+  font-size: 0.9rem;
+  padding: 4px 0;
+  margin-left: 10px;
+  color: #444;
+}
+
+.comments form {
+  display: flex;
+  margin-top: 10px;
+  justify-content: center;
+}
+
+.comments input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  margin-right: 5px;
+}
+
+.comments button {
+  background-color: #e67e22;
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.comments button:hover {
+  background-color: #d35400;
+}
